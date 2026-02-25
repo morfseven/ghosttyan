@@ -205,4 +205,58 @@ input[type="checkbox"]:checked {
 
 /* --- Components (Modals, Menus, Tooltips) --- */
 
+/* Modals */
+.modal-bg {
+  background-color: rgba(29, 31, 33, 0.85);
+}
+
+.modal {
+  background-color: #292c33;
+  border: 1px solid #3e4350;
+  border-radius: 4px;
+}
+
+/* Menus */
+.menu {
+  background-color: #292c33;
+  border: 1px solid #3e4350;
+  border-radius: 2px;
+}
+
+.menu-item:hover {
+  background-color: #363a43;
+}
+
+.menu-item.selected {
+  background-color: #363a43;
+  color: #ffffff;
+}
+
+/* Tooltips */
+.tooltip {
+  background-color: #363a43;
+  color: #c5c8c6;
+  border-radius: 2px;
+}
+
+/* Search */
+.search-result-file-title {
+  color: #ad95b8;
+}
+
+.search-result-file-matched-text {
+  color: #e9c880;
+}
+
+/* Prompt / Command palette */
+.prompt {
+  background-color: #292c33;
+  border: 1px solid #3e4350;
+  border-radius: 4px;
+}
+
+.suggestion-item.is-selected {
+  background-color: #363a43;
+}
+
 /* --- Scrollbar --- */
