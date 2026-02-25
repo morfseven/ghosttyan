@@ -111,6 +111,31 @@
   color: #ad95b8;
 }
 
+/* Status bar */
+.status-bar {
+  background-color: #1d1f21;
+  border-top: none;
+  color: #666666;
+  font-size: 12px;
+}
+
+.status-bar-item {
+  color: #666666;
+}
+
+.status-bar-item:hover {
+  color: #c5c8c6;
+}
+
+/* Titlebar */
+.titlebar {
+  background-color: #1d1f21;
+}
+
+.titlebar-text {
+  color: #c5c8c6;
+}
+
 /* --- Editor Content --- */
 
 /* --- Markdown Elements --- */
