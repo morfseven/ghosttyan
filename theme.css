@@ -43,6 +43,40 @@
 
 /* --- UI Chrome (Tabs, Sidebar, Status bar) --- */
 
+/* Tab container */
+.workspace-tab-header-container {
+  background-color: #1d1f21;
+  border-bottom: none;
+}
+
+/* Individual tabs */
+.workspace-tab-header {
+  background-color: transparent;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  padding: 6px 12px;
+}
+
+/* Active tab */
+.workspace-tab-header.is-active {
+  background-color: transparent;
+  border-bottom: 2px solid #ad95b8;
+}
+
+.workspace-tab-header.is-active .workspace-tab-header-inner-title {
+  color: #ffffff;
+}
+
+/* Inactive tab text */
+.workspace-tab-header-inner-title {
+  color: #c5c8c6;
+}
+
+/* Tab hover */
+.workspace-tab-header:hover {
+  background-color: rgba(54, 58, 67, 0.5);
+}
+
 /* --- Editor Content --- */
 
 /* --- Markdown Elements --- */
