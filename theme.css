@@ -47,6 +47,12 @@
   --h4-color: #b7bd73;
   --h5-color: #e9c880;
   --h6-color: #c5c8c6;
+
+  /* --- Code (terminal within terminal) --- */
+  --code-normal:     #c5c8c6;
+  --code-background: #1d1f21;
+  --code-comment:    #666666;
+  --inline-code-color: #95bdb7;
 }
 
 /* --- UI Chrome (Tabs, Sidebar, Status bar) --- */
@@ -145,6 +151,18 @@
 }
 
 /* --- Editor Content --- */
+
+/* Code block styling */
+.markdown-rendered pre {
+  background-color: #1d1f21;
+  border: 1px solid #3e4350;
+  border-radius: 2px;
+  padding: 12px 16px;
+}
+
+.markdown-rendered code {
+  border-radius: 2px;
+}
 
 /* --- Markdown Elements --- */
 
