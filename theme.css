@@ -28,6 +28,17 @@
   --text-success:    #b7bd73;
   --text-selection:  rgba(173, 149, 184, 0.2);
   --text-accent:     #ad95b8;
+
+  /* --- Accent (Ghostty ANSI Magenta) --- */
+  --accent-h: 277;
+  --accent-s: 20%;
+  --accent-l: 65%;
+
+  --interactive-normal:      #363a43;
+  --interactive-hover:       #3e4350;
+  --interactive-accent:      #ad95b8;
+  --interactive-accent-hover:#bc99d4;
+  --interactive-accent-rgb:  173, 149, 184;
 }
 
 /* --- UI Chrome (Tabs, Sidebar, Status bar) --- */
