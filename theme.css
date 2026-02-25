@@ -64,6 +64,19 @@
   /* --- Bold / Italic --- */
   --bold-color:   #ffffff;
   --italic-color: #c5c8c6;
+
+  /* --- Global refinements --- */
+  --radius-s: 2px;
+  --radius-m: 4px;
+  --radius-l: 4px;
+  --divider-color: #3e4350;
+
+  /* --- Graph view --- */
+  --graph-line:            #3e4350;
+  --graph-node:            #c5c8c6;
+  --graph-node-focused:    #ad95b8;
+  --graph-node-tag:        #e9c880;
+  --graph-node-attachment: #88a1bb;
 }
 
 /* --- UI Chrome (Tabs, Sidebar, Status bar) --- */
@@ -259,4 +272,27 @@ input[type="checkbox"]:checked {
   background-color: #363a43;
 }
 
+/* Toggle */
+.checkbox-container.is-enabled {
+  background-color: #ad95b8;
+}
+
 /* --- Scrollbar --- */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #363a43;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #666666;
+}
