@@ -77,6 +77,40 @@
   background-color: rgba(54, 58, 67, 0.5);
 }
 
+/* Sidebar (left) */
+.workspace-sidedock,
+.mod-left-split {
+  background-color: #1d1f21;
+}
+
+/* Navigation items */
+.nav-file-title,
+.nav-folder-title {
+  color: #c5c8c6;
+  border-radius: 2px;
+}
+
+.nav-file-title:hover,
+.nav-folder-title:hover {
+  background-color: #363a43;
+  color: #ffffff;
+}
+
+.nav-file-title.is-active {
+  background-color: #363a43;
+  color: #ffffff;
+}
+
+/* Nav indentation guides */
+.nav-folder-children .nav-folder-children {
+  border-left: 1px solid #3e4350;
+}
+
+/* Vault name */
+.nav-header .vault-name {
+  color: #ad95b8;
+}
+
 /* --- Editor Content --- */
 
 /* --- Markdown Elements --- */
