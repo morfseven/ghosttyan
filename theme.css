@@ -53,6 +53,17 @@
   --code-background: #1d1f21;
   --code-comment:    #666666;
   --inline-code-color: #95bdb7;
+
+  /* --- Links --- */
+  --link-color:                #ad95b8;
+  --link-color-hover:          #bc99d4;
+  --link-external-color:       #88a1bb;
+  --link-external-color-hover: #83a5d6;
+  --link-unresolved-color:     #bf6b69;
+
+  /* --- Bold / Italic --- */
+  --bold-color:   #ffffff;
+  --italic-color: #c5c8c6;
 }
 
 /* --- UI Chrome (Tabs, Sidebar, Status bar) --- */
@@ -165,6 +176,32 @@
 }
 
 /* --- Markdown Elements --- */
+
+/* Tags */
+.tag {
+  background-color: rgba(233, 200, 128, 0.15);
+  color: #e9c880;
+  border-radius: 2px;
+  padding: 1px 6px;
+}
+
+/* Blockquotes */
+.markdown-rendered blockquote {
+  border-left: 3px solid #88a1bb;
+  background-color: rgba(136, 161, 187, 0.05);
+  border-radius: 0;
+}
+
+/* Checkboxes */
+input[type="checkbox"]:checked {
+  background-color: #ad95b8;
+  border-color: #ad95b8;
+}
+
+/* Horizontal rule */
+.markdown-rendered hr {
+  border-color: #3e4350;
+}
 
 /* --- Components (Modals, Menus, Tooltips) --- */
 
