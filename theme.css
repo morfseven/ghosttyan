@@ -39,6 +39,14 @@
   --interactive-accent:      #ad95b8;
   --interactive-accent-hover:#bc99d4;
   --interactive-accent-rgb:  173, 149, 184;
+
+  /* --- Headings (Ghostty ANSI palette hierarchy) --- */
+  --h1-color: #bc99d4;
+  --h2-color: #88a1bb;
+  --h3-color: #95bdb7;
+  --h4-color: #b7bd73;
+  --h5-color: #e9c880;
+  --h6-color: #c5c8c6;
 }
 
 /* --- UI Chrome (Tabs, Sidebar, Status bar) --- */
