@@ -5,6 +5,29 @@
 
 /* --- Color Foundation --- */
 .theme-dark {
+  /* --- Backgrounds (Ghostty default palette) --- */
+  --background-primary:         #292c33;
+  --background-primary-alt:     #292c33;
+  --background-secondary:       #1d1f21;
+  --background-secondary-alt:   #1d1f21;
+  --background-modifier-border: #3e4350;
+  --background-modifier-form-field: #363a43;
+  --background-modifier-form-field-highlighted: #3e4350;
+  --background-modifier-box-shadow: rgba(0, 0, 0, 0.3);
+  --background-modifier-success: #b7bd73;
+  --background-modifier-error:  #bf6b69;
+  --background-modifier-error-rgb: 191, 107, 105;
+  --background-modifier-cover:  rgba(29, 31, 33, 0.8);
+
+  /* --- Text (Ghostty default palette) --- */
+  --text-normal:     #ffffff;
+  --text-muted:      #c5c8c6;
+  --text-faint:      #666666;
+  --text-on-accent:  #1d1f21;
+  --text-error:      #c55757;
+  --text-success:    #b7bd73;
+  --text-selection:  rgba(173, 149, 184, 0.2);
+  --text-accent:     #ad95b8;
 }
 
 /* --- UI Chrome (Tabs, Sidebar, Status bar) --- */
