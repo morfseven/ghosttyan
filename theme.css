@@ -7,9 +7,9 @@
 .theme-dark {
   /* --- Backgrounds (Ghostty default palette) --- */
   --background-primary:         #292c33;
-  --background-primary-alt:     #292c33;
+  --background-primary-alt:     var(--background-primary);
   --background-secondary:       #1d1f21;
-  --background-secondary-alt:   #1d1f21;
+  --background-secondary-alt:   var(--background-secondary);
   --background-modifier-border: #3e4350;
   --background-modifier-form-field: #363a43;
   --background-modifier-form-field-highlighted: #3e4350;
@@ -66,10 +66,15 @@
   --italic-color: #c5c8c6;
   --text-highlight-bg: rgba(233, 200, 128, 0.25);
 
+  /* --- Tags & Elements --- */
+  --ghosttyan-tag-color: #e9c880;
+  --ghosttyan-blockquote-border: #88a1bb;
+
   /* --- Global refinements --- */
-  --radius-s: 2px;
-  --radius-m: 4px;
-  --radius-l: 4px;
+  --ghosttyan-border-radius: 2px;
+  --radius-s: var(--ghosttyan-border-radius);
+  --radius-m: var(--ghosttyan-border-radius);
+  --radius-l: var(--ghosttyan-border-radius);
   --divider-color: #3e4350;
 
   /* --- Graph view --- */
@@ -195,14 +200,14 @@
 /* Tags */
 .theme-dark .tag {
   background-color: rgba(233, 200, 128, 0.15);
-  color: #e9c880;
+  color: var(--ghosttyan-tag-color);
   border-radius: 2px;
   padding: 1px 6px;
 }
 
 /* Blockquotes */
 .theme-dark .markdown-rendered blockquote {
-  border-left: 3px solid #88a1bb;
+  border-left: 3px solid var(--ghosttyan-blockquote-border);
   background-color: rgba(136, 161, 187, 0.05);
   border-radius: 0;
 }
@@ -260,7 +265,7 @@
 }
 
 .theme-dark .search-result-file-matched-text {
-  color: #e9c880;
+  color: var(--ghosttyan-tag-color);
 }
 
 /* Prompt / Command palette */
