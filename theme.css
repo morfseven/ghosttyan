@@ -1,3 +1,207 @@
+/* @settings
+
+name: Ghosttyan
+id: ghosttyan
+settings:
+  -
+    id: colors
+    title: Colors
+    type: heading
+    level: 1
+    collapsed: true
+    description: Customize the Ghosttyan color palette
+  -
+    id: accent-color
+    title: Accent
+    type: heading
+    level: 2
+    collapsed: true
+  -
+    id: accent
+    title: Accent color
+    type: variable-themed-color
+    format: hsl-split
+    default-dark: '#ad95b8'
+  -
+    id: backgrounds
+    title: Backgrounds
+    type: heading
+    level: 2
+    collapsed: true
+  -
+    id: background-primary
+    title: Editor background
+    type: variable-themed-color
+    format: hex
+    default-dark: '#292c33'
+  -
+    id: background-secondary
+    title: Sidebar background
+    type: variable-themed-color
+    format: hex
+    default-dark: '#1d1f21'
+  -
+    id: text-colors
+    title: Text
+    type: heading
+    level: 2
+    collapsed: true
+  -
+    id: text-normal
+    title: Normal text
+    type: variable-themed-color
+    format: hex
+    default-dark: '#ffffff'
+  -
+    id: text-muted
+    title: Muted text
+    type: variable-themed-color
+    format: hex
+    default-dark: '#c5c8c6'
+  -
+    id: bold-color
+    title: Bold text
+    type: variable-themed-color
+    format: hex
+    default-dark: '#ffffff'
+  -
+    id: italic-color
+    title: Italic text
+    type: variable-themed-color
+    format: hex
+    default-dark: '#c5c8c6'
+  -
+    id: text-highlight-bg
+    title: Highlight background
+    type: variable-themed-color
+    format: hex
+    opacity: true
+    default-dark: '#e9c880'
+  -
+    id: headings
+    title: Headings
+    type: heading
+    level: 1
+    collapsed: true
+    description: Customize heading colors (Ghostty ANSI palette)
+  -
+    id: h1-color
+    title: Heading 1
+    type: variable-themed-color
+    format: hex
+    default-dark: '#bc99d4'
+  -
+    id: h2-color
+    title: Heading 2
+    type: variable-themed-color
+    format: hex
+    default-dark: '#88a1bb'
+  -
+    id: h3-color
+    title: Heading 3
+    type: variable-themed-color
+    format: hex
+    default-dark: '#95bdb7'
+  -
+    id: h4-color
+    title: Heading 4
+    type: variable-themed-color
+    format: hex
+    default-dark: '#b7bd73'
+  -
+    id: h5-color
+    title: Heading 5
+    type: variable-themed-color
+    format: hex
+    default-dark: '#e9c880'
+  -
+    id: h6-color
+    title: Heading 6
+    type: variable-themed-color
+    format: hex
+    default-dark: '#c5c8c6'
+  -
+    id: code-settings
+    title: Code
+    type: heading
+    level: 1
+    collapsed: true
+    description: Customize code block and inline code appearance
+  -
+    id: inline-code-color
+    title: Inline code color
+    type: variable-themed-color
+    format: hex
+    default-dark: '#95bdb7'
+  -
+    id: code-background
+    title: Code block background
+    type: variable-themed-color
+    format: hex
+    default-dark: '#1d1f21'
+  -
+    id: link-settings
+    title: Links
+    type: heading
+    level: 1
+    collapsed: true
+    description: Customize link colors
+  -
+    id: link-external-color
+    title: External link
+    type: variable-themed-color
+    format: hex
+    default-dark: '#88a1bb'
+  -
+    id: link-unresolved-color
+    title: Unresolved link
+    type: variable-themed-color
+    format: hex
+    default-dark: '#bf6b69'
+  -
+    id: tags-elements
+    title: Tags & Elements
+    type: heading
+    level: 1
+    collapsed: true
+    description: Customize tags, blockquotes, and other elements
+  -
+    id: ghosttyan-tag-color
+    title: Tag color
+    type: variable-themed-color
+    format: hex
+    default-dark: '#e9c880'
+  -
+    id: ghosttyan-blockquote-border
+    title: Blockquote border
+    type: variable-themed-color
+    format: hex
+    default-dark: '#88a1bb'
+  -
+    id: ui-settings
+    title: UI
+    type: heading
+    level: 1
+    collapsed: true
+    description: Customize UI elements
+  -
+    id: ghosttyan-border-radius
+    title: Border radius
+    type: variable-number-slider
+    default: 2
+    min: 0
+    max: 12
+    step: 1
+    format: px
+  -
+    id: divider-color
+    title: Divider color
+    type: variable-themed-color
+    format: hex
+    default-dark: '#3e4350'
+
+*/
+
 /* ============================================
    Ghosttyan - Obsidian Theme
    Ghostty terminal-inspired dark theme
