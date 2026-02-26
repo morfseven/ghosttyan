@@ -26,8 +26,8 @@
   --text-on-accent:  #1d1f21;
   --text-error:      #c55757;
   --text-success:    #b7bd73;
-  --text-selection:  rgba(173, 149, 184, 0.2);
-  --text-accent:     #ad95b8;
+  --text-selection:  hsla(var(--accent-h), var(--accent-s), var(--accent-l), 0.2);
+  --text-accent:     hsl(var(--accent-h), var(--accent-s), var(--accent-l));
 
   /* --- Accent (Ghostty ANSI Magenta) --- */
   --accent-h: 281;
@@ -36,9 +36,8 @@
 
   --interactive-normal:      #363a43;
   --interactive-hover:       #3e4350;
-  --interactive-accent:      #ad95b8;
-  --interactive-accent-hover:#bc99d4;
-  --interactive-accent-rgb:  173, 149, 184;
+  --interactive-accent:      hsl(var(--accent-h), var(--accent-s), var(--accent-l));
+  --interactive-accent-hover: hsl(var(--accent-h), var(--accent-s), calc(var(--accent-l) + 10%));
 
   /* --- Headings (Ghostty ANSI palette hierarchy) --- */
   --h1-color: #bc99d4;
@@ -55,8 +54,8 @@
   --inline-code-color: #95bdb7;
 
   /* --- Links --- */
-  --link-color:                #ad95b8;
-  --link-color-hover:          #bc99d4;
+  --link-color:                hsl(var(--accent-h), var(--accent-s), var(--accent-l));
+  --link-color-hover:          hsl(var(--accent-h), var(--accent-s), calc(var(--accent-l) + 10%));
   --link-external-color:       #88a1bb;
   --link-external-color-hover: #83a5d6;
   --link-unresolved-color:     #bf6b69;
@@ -80,7 +79,7 @@
   /* --- Graph view --- */
   --graph-line:            #3e4350;
   --graph-node:            #c5c8c6;
-  --graph-node-focused:    #ad95b8;
+  --graph-node-focused:    hsl(var(--accent-h), var(--accent-s), var(--accent-l));
   --graph-node-tag:        #e9c880;
   --graph-node-attachment: #88a1bb;
 }
