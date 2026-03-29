@@ -21,7 +21,7 @@ settings:
     title: Accent color
     type: variable-themed-color
     format: hsl-split
-    default-dark: '#ad95b8'
+    default-dark: '#b294bb'
   -
     id: backgrounds
     title: Backgrounds
@@ -33,7 +33,7 @@ settings:
     title: Editor background
     type: variable-themed-color
     format: hex
-    default-dark: '#292c33'
+    default-dark: '#282c34'
   -
     id: background-secondary
     title: Sidebar background
@@ -57,7 +57,7 @@ settings:
     title: Muted text
     type: variable-themed-color
     format: hex
-    default-dark: '#c5c8c6'
+    default-dark: '#c4c8c6'
   -
     id: bold-color
     title: Bold text
@@ -69,14 +69,14 @@ settings:
     title: Italic text
     type: variable-themed-color
     format: hex
-    default-dark: '#c5c8c6'
+    default-dark: '#c4c8c6'
   -
     id: text-highlight-bg
     title: Highlight background
     type: variable-themed-color
     format: hex
     opacity: true
-    default-dark: '#e9c880'
+    default-dark: '#f0c674'
   -
     id: headings
     title: Headings
@@ -89,37 +89,37 @@ settings:
     title: Heading 1
     type: variable-themed-color
     format: hex
-    default-dark: '#bc99d4'
+    default-dark: '#b294bb'
   -
     id: h2-color
     title: Heading 2
     type: variable-themed-color
     format: hex
-    default-dark: '#88a1bb'
+    default-dark: '#82a2be'
   -
     id: h3-color
     title: Heading 3
     type: variable-themed-color
     format: hex
-    default-dark: '#95bdb7'
+    default-dark: '#8abeb7'
   -
     id: h4-color
     title: Heading 4
     type: variable-themed-color
     format: hex
-    default-dark: '#b7bd73'
+    default-dark: '#b6bd68'
   -
     id: h5-color
     title: Heading 5
     type: variable-themed-color
     format: hex
-    default-dark: '#e9c880'
+    default-dark: '#f0c674'
   -
     id: h6-color
     title: Heading 6
     type: variable-themed-color
     format: hex
-    default-dark: '#c5c8c6'
+    default-dark: '#c4c8c6'
   -
     id: code-settings
     title: Code
@@ -132,7 +132,7 @@ settings:
     title: Inline code color
     type: variable-themed-color
     format: hex
-    default-dark: '#95bdb7'
+    default-dark: '#8abeb7'
   -
     id: code-background
     title: Code block background
@@ -151,13 +151,13 @@ settings:
     title: External link
     type: variable-themed-color
     format: hex
-    default-dark: '#88a1bb'
+    default-dark: '#82a2be'
   -
     id: link-unresolved-color
     title: Unresolved link
     type: variable-themed-color
     format: hex
-    default-dark: '#bf6b69'
+    default-dark: '#cc6566'
   -
     id: tags-elements
     title: Tags & Elements
@@ -170,13 +170,13 @@ settings:
     title: Tag color
     type: variable-themed-color
     format: hex
-    default-dark: '#e9c880'
+    default-dark: '#f0c674'
   -
     id: ghosttyan-blockquote-border
     title: Blockquote border
     type: variable-themed-color
     format: hex
-    default-dark: '#88a1bb'
+    default-dark: '#82a2be'
   -
     id: ui-settings
     title: UI
@@ -209,69 +209,69 @@ settings:
 
 /* --- Color Foundation --- */
 .theme-dark {
-  /* --- Backgrounds (Ghostty default palette) --- */
-  --background-primary:         #292c33;
+  /* --- Backgrounds (Ghostty Default Style Dark) --- */
+  --background-primary:         #282c34;
   --background-primary-alt:     var(--background-primary);
   --background-secondary:       #1d1f21;
   --background-secondary-alt:   var(--background-secondary);
   --background-modifier-border: #3e4350;
-  --background-modifier-form-field: #363a43;
+  --background-modifier-form-field: #353a44;
   --background-modifier-form-field-highlighted: #3e4350;
   --background-modifier-box-shadow: rgba(0, 0, 0, 0.3);
-  --background-modifier-success: #b7bd73;
-  --background-modifier-error:  #bf6b69;
-  --background-modifier-error-rgb: 191, 107, 105;
+  --background-modifier-success: #b6bd68;
+  --background-modifier-error:  #cc6566;
+  --background-modifier-error-rgb: 204, 101, 102;
   --background-modifier-cover:  rgba(29, 31, 33, 0.8);
 
-  /* --- Text (Ghostty default palette) --- */
+  /* --- Text (Ghostty Default Style Dark) --- */
   --text-normal:     #ffffff;
-  --text-muted:      #c5c8c6;
+  --text-muted:      #c4c8c6;
   --text-faint:      #666666;
-  --text-on-accent:  #1d1f21;
-  --text-error:      #c55757;
-  --text-success:    #b7bd73;
+  --text-on-accent:  #282c34;
+  --text-error:      #d54e53;
+  --text-success:    #b6bd68;
   --text-selection:  hsla(var(--accent-h), var(--accent-s), var(--accent-l), 0.2);
   --text-accent:     hsl(var(--accent-h), var(--accent-s), var(--accent-l));
 
-  /* --- Accent (Ghostty ANSI Magenta) --- */
-  --accent-h: 281;
-  --accent-s: 20%;
-  --accent-l: 65%;
+  /* --- Accent (Ghostty ANSI Magenta #b294bb) --- */
+  --accent-h: 286;
+  --accent-s: 22%;
+  --accent-l: 66%;
 
-  --interactive-normal:      #363a43;
+  --interactive-normal:      #353a44;
   --interactive-hover:       #3e4350;
   --interactive-accent:      hsl(var(--accent-h), var(--accent-s), var(--accent-l));
   --interactive-accent-hover: hsl(var(--accent-h), var(--accent-s), calc(var(--accent-l) + 10%));
 
-  /* --- Headings (Ghostty ANSI palette hierarchy) --- */
-  --h1-color: #bc99d4;
-  --h2-color: #88a1bb;
-  --h3-color: #95bdb7;
-  --h4-color: #b7bd73;
-  --h5-color: #e9c880;
-  --h6-color: #c5c8c6;
+  /* --- Headings (Ghostty ANSI palette) --- */
+  --h1-color: #b294bb;
+  --h2-color: #82a2be;
+  --h3-color: #8abeb7;
+  --h4-color: #b6bd68;
+  --h5-color: #f0c674;
+  --h6-color: #c4c8c6;
 
   /* --- Code (terminal within terminal) --- */
-  --code-normal:     #c5c8c6;
+  --code-normal:     #c4c8c6;
   --code-background: #1d1f21;
   --code-comment:    #666666;
-  --inline-code-color: #95bdb7;
+  --inline-code-color: #8abeb7;
 
   /* --- Links --- */
   --link-color:                hsl(var(--accent-h), var(--accent-s), var(--accent-l));
   --link-color-hover:          hsl(var(--accent-h), var(--accent-s), calc(var(--accent-l) + 10%));
-  --link-external-color:       #88a1bb;
-  --link-external-color-hover: #83a5d6;
-  --link-unresolved-color:     #bf6b69;
+  --link-external-color:       #82a2be;
+  --link-external-color-hover: #7aa6da;
+  --link-unresolved-color:     #cc6566;
 
   /* --- Bold / Italic / Highlight --- */
   --bold-color:   #ffffff;
-  --italic-color: #c5c8c6;
-  --text-highlight-bg: rgba(233, 200, 128, 0.25);
+  --italic-color: #c4c8c6;
+  --text-highlight-bg: rgba(240, 198, 116, 0.25);
 
   /* --- Tags & Elements --- */
-  --ghosttyan-tag-color: #e9c880;
-  --ghosttyan-blockquote-border: #88a1bb;
+  --ghosttyan-tag-color: #f0c674;
+  --ghosttyan-blockquote-border: #82a2be;
 
   /* --- Global refinements --- */
   --ghosttyan-border-radius: 2px;
@@ -282,10 +282,10 @@ settings:
 
   /* --- Graph view --- */
   --graph-line:            #3e4350;
-  --graph-node:            #c5c8c6;
+  --graph-node:            #c4c8c6;
   --graph-node-focused:    hsl(var(--accent-h), var(--accent-s), var(--accent-l));
-  --graph-node-tag:        #e9c880;
-  --graph-node-attachment: #88a1bb;
+  --graph-node-tag:        #f0c674;
+  --graph-node-attachment: #82a2be;
 }
 
 /* --- UI Chrome (Tabs, Sidebar, Status bar) --- */
@@ -294,20 +294,21 @@ settings:
 .theme-dark .workspace-tab-header-container {
   background-color: var(--background-secondary);
   border-bottom: none;
+  padding: 4px 4px 4px;
 }
 
-/* Individual tabs */
+/* Individual tabs — Ghostty pill style */
 .theme-dark .workspace-tab-header {
   background-color: transparent;
-  border-bottom: 2px solid transparent;
-  border-radius: 0;
-  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  padding: 4px 12px;
+  margin: 0 1px;
 }
 
-/* Active tab */
+/* Active tab — Ghostty pill highlight */
 .theme-dark .workspace-tab-header.is-active {
-  background-color: transparent;
-  border-bottom: 2px solid var(--interactive-accent);
+  background-color: rgba(255, 255, 255, 0.08);
 }
 
 .theme-dark .workspace-tab-header.is-active .workspace-tab-header-inner-title {
@@ -316,12 +317,12 @@ settings:
 
 /* Inactive tab text */
 .theme-dark .workspace-tab-header-inner-title {
-  color: var(--text-muted);
+  color: var(--text-faint);
 }
 
 /* Tab hover */
 .theme-dark .workspace-tab-header:hover {
-  background-color: rgba(54, 58, 67, 0.5);
+  background-color: rgba(255, 255, 255, 0.05);
 }
 
 /* Sidebars */
@@ -329,6 +330,11 @@ settings:
 .theme-dark .mod-left-split,
 .theme-dark .mod-right-split {
   background-color: var(--background-secondary);
+}
+
+/* Sidebar-to-content border — seamless transition */
+.theme-dark .workspace-leaf-resize-handle {
+  border-color: transparent;
 }
 
 /* Navigation items */
@@ -402,7 +408,7 @@ settings:
 
 /* Tags */
 .theme-dark .tag {
-  background-color: rgba(233, 200, 128, 0.15);
+  background-color: rgba(240, 198, 116, 0.15);
   color: var(--ghosttyan-tag-color);
   border-radius: 2px;
   padding: 1px 6px;
@@ -411,7 +417,7 @@ settings:
 /* Blockquotes */
 .theme-dark .markdown-rendered blockquote {
   border-left: 3px solid var(--ghosttyan-blockquote-border);
-  background-color: rgba(136, 161, 187, 0.05);
+  background-color: rgba(130, 162, 190, 0.05);
   border-radius: 0;
 }
 
@@ -485,6 +491,31 @@ settings:
 /* Toggle */
 .theme-dark .checkbox-container.is-enabled {
   background-color: var(--interactive-accent);
+}
+
+/* --- Dataview inline fields --- */
+
+.theme-dark .dataview.inline-field .inline-field-key,
+.theme-dark .inline-field-key {
+  background-color: var(--background-modifier-form-field) !important;
+  color: var(--text-faint) !important;
+  padding: 2px 6px;
+  border-radius: 4px 0 0 4px;
+  font-size: 0.9em;
+}
+
+.theme-dark .dataview.inline-field .inline-field-value,
+.theme-dark .inline-field-value {
+  background-color: var(--background-modifier-form-field) !important;
+  padding: 2px 6px;
+  border-radius: 0 4px 4px 0;
+}
+
+.theme-dark .dataview.inline-field-standalone-value,
+.theme-dark .inline-field-standalone-value {
+  background-color: var(--background-modifier-form-field) !important;
+  padding: 2px 6px;
+  border-radius: 4px;
 }
 
 /* --- Scrollbar --- */
